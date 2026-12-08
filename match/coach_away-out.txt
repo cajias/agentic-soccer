@@ -1,0 +1,21 @@
+**Server gone — match has ended. Full time.**
+
+---
+
+## Post-Match Report — AWAY Coach
+
+**Final Score: Home 11 – Away 0**
+
+**Match summary:**
+The sim server disconnected at ~88:30, confirming the match had nearly run its course (tick ~2970 of 3000). We never scored.
+
+**What worked:**
+- Overrides consistently got forwards and wingers into the attacking third when applied — at 77:58 we had 6 players in their half including CM-left, LW, and ST in the opposition box
+- CB-right was regularly anchored back to prevent catastrophic counter-exposure
+
+**What didn't work:**
+- The engine's default pull toward the defensive center was relentless — every 10–15 real-time minutes (≈400 ticks), all 10 outfield players would collapse back to "holding/closing in defensive third, center"
+- Reading cycles were ~10 minutes of match time apart due to API response latency, so overrides expired between reads and let in 2–3 goals per cycle
+- CMs kept returning to our defensive third even when overridden to midfield, neutralizing the possession platform needed to feed the forwards
+
+**Lesson for next match:** Issue overrides every 2–3 cycles on the same players (ST, LW, RW, CM-center) as standing instructions rather than reactive fixes — the default defensive gravity in this engine requires continuous reinforcement, not one-time nudges.

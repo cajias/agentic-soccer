@@ -1,0 +1,5 @@
+pygame 2.6.1 (SDL 2.28.4, Python 3.12.3)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+/opt/venv/lib/python3.12/site-packages/pygame/sysfont.py:221: UserWarning: 'fc-list' is missing, system fonts cannot be loaded on your platform
+  warnings.warn(
+WROTE 375 frames from 3000 ticks (step=8) -> match/frames
